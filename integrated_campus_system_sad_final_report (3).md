@@ -1,15 +1,15 @@
-# Integrated Campus System (整合式校園系統)
+# Integrated-Campus-System
+A Systems Analysis &amp; Design report for an Integrated Campus System uniting fragmented university portals, campus announcements, real-time scooter parking monitoring/prediction, and live store status tracking—complete with DFDs, ERD/3NF, and UML diagrams.
 
 **System Analysis and Design — Group 8 Final Report**
 
 ### Team Members
-
-* `B114020008` Hao-Lun Lin
-* `B114020011` Yu-Cheng Chang
-* `B114020019` Shih-Chuan Tung
-* `B114020023` Ching-Tang Fang
-* `B114020024` Chang-En Wu
-* `B114020045` Tsung-Lin Wu
+* `B114020008` Hao-Lun Lin (林澔侖)
+* `B114020011` Yu-Cheng Chang (張宇承)
+* `B114020019` Shih-Chuan Tung (董世詮)
+* `B114020023` Ching-Tang Fang (方敬棠)
+* `B114020024` Chang-En Wu (吳長恩)
+* `B114020045` Tsung-Lin Wu (吳宗霖)
 
 ---
 
